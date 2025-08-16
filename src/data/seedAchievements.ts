@@ -1,0 +1,148 @@
+import type { Achievement } from '../types';
+
+export const seedAchievements: Achievement[] = [
+  {
+    id: 'first-task',
+    name: 'Getting Started',
+    description: 'Complete your first task',
+    icon: '🎯',
+    condition: {
+      type: 'total_tasks',
+      value: 1,
+    },
+    isUnlocked: false,
+    createdAt: new Date('2024-01-01'),
+  },
+  {
+    id: 'task-master',
+    name: 'Task Master',
+    description: 'Complete 10 tasks',
+    icon: '✅',
+    condition: {
+      type: 'total_tasks',
+      value: 10,
+    },
+    isUnlocked: false,
+    createdAt: new Date('2024-01-01'),
+  },
+  {
+    id: 'century',
+    name: 'Century Club',
+    description: 'Complete 100 tasks',
+    icon: '💯',
+    condition: {
+      type: 'total_tasks',
+      value: 100,
+    },
+    isUnlocked: false,
+    createdAt: new Date('2024-01-01'),
+  },
+  {
+    id: 'early-bird',
+    name: 'Early Bird',
+    description: 'Complete 3 tasks in one day',
+    icon: '🌅',
+    condition: {
+      type: 'streak',
+      value: 1,
+    },
+    isUnlocked: false,
+    createdAt: new Date('2024-01-01'),
+  },
+  {
+    id: 'streak-3',
+    name: 'Building Momentum',
+    description: 'Maintain a 3-day completion streak',
+    icon: '🔥',
+    condition: {
+      type: 'streak',
+      value: 3,
+    },
+    isUnlocked: false,
+    createdAt: new Date('2024-01-01'),
+  },
+  {
+    id: 'streak-7',
+    name: 'Week Warrior',
+    description: 'Maintain a 7-day completion streak',
+    icon: '⚡',
+    condition: {
+      type: 'streak',
+      value: 7,
+    },
+    isUnlocked: false,
+    createdAt: new Date('2024-01-01'),
+  },
+  {
+    id: 'streak-30',
+    name: 'Unstoppable',
+    description: 'Maintain a 30-day completion streak',
+    icon: '🚀',
+    condition: {
+      type: 'streak',
+      value: 30,
+    },
+    isUnlocked: false,
+    createdAt: new Date('2024-01-01'),
+  },
+  {
+    id: 'time-tracker',
+    name: 'Time Tracker',
+    description: 'Log 10 hours of work time',
+    icon: '⏱️',
+    condition: {
+      type: 'total_hours',
+      value: 10,
+    },
+    isUnlocked: false,
+    createdAt: new Date('2024-01-01'),
+  },
+  {
+    id: 'dedication',
+    name: 'Dedication',
+    description: 'Log 100 hours of work time',
+    icon: '💪',
+    condition: {
+      type: 'total_hours',
+      value: 100,
+    },
+    isUnlocked: false,
+    createdAt: new Date('2024-01-01'),
+  },
+  {
+    id: 'goal-getter',
+    name: 'Goal Getter',
+    description: 'Achieve daily goals for 5 consecutive days',
+    icon: '🎯',
+    condition: {
+      type: 'consecutive_goals',
+      value: 5,
+    },
+    isUnlocked: false,
+    createdAt: new Date('2024-01-01'),
+  },
+  {
+    id: 'perfectionist',
+    name: 'Perfectionist',
+    description: 'Achieve daily goals for 30 consecutive days',
+    icon: '⭐',
+    condition: {
+      type: 'consecutive_goals',
+      value: 30,
+    },
+    isUnlocked: false,
+    createdAt: new Date('2024-01-01'),
+  },
+  {
+    id: 'organizer',
+    name: 'Super Organizer',
+    description: 'Complete 50 tasks',
+    icon: '📋',
+    condition: {
+      type: 'total_tasks',
+      value: 50,
+    },
+    isUnlocked: false,
+    createdAt: new Date('2024-01-01'),
+  },
+];

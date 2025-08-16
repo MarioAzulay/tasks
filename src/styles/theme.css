@@ -1,0 +1,244 @@
+/* Theme CSS Variables - Dynamically updated by theme system */
+:root {
+  /* Primary colors */
+  --theme-primary: #5E81AC;
+  --theme-primaryHover: #81A1C1;
+  --theme-primaryActive: #4C566A;
+  --theme-primaryLight: #88C0D0;
+  
+  /* Background colors */
+  --theme-background: #2E3440;
+  --theme-surface: #3B4252;
+  --theme-surfaceHover: #434C5E;
+  --theme-surfaceActive: #4C566A;
+  
+  /* Text colors */
+  --theme-text: #ECEFF4;
+  --theme-textSecondary: #D8DEE9;
+  --theme-textMuted: #9CA3AF;
+  
+  /* Border colors */
+  --theme-border: #4C566A;
+  --theme-borderLight: #5E81AC;
+  
+  /* Status colors */
+  --theme-success: #A3BE8C;
+  --theme-warning: #EBCB8B;
+  --theme-error: #BF616A;
+  --theme-info: #88C0D0;
+  
+  /* Task status colors */
+  --theme-todo: #5E81AC;
+  --theme-inProgress: #EBCB8B;
+  --theme-onHold: #D08770;
+  --theme-done: #A3BE8C;
+  
+  /* Priority colors */
+  --theme-high: #BF616A;
+  --theme-medium: #EBCB8B;
+  --theme-low: #A3BE8C;
+  
+  /* Special colors */
+  --theme-accent: #88C0D0;
+  --theme-accentHover: #8FBCBB;
+  --theme-highlight: #434C5E;
+  --theme-shadow: rgba(0, 0, 0, 0.3);
+}
+
+/* Apply theme to body and main containers */
+body {
+  background-color: var(--theme-background) !important;
+  color: var(--theme-text) !important;
+}
+
+/* Override Mantine default colors */
+.mantine-AppShell-main {
+  background-color: var(--theme-background) !important;
+}
+
+.mantine-AppShell-header {
+  background-color: var(--theme-surface) !important;
+  border-bottom-color: var(--theme-border) !important;
+}
+
+.mantine-AppShell-navbar {
+  background-color: var(--theme-surface) !important;
+  border-right-color: var(--theme-border) !important;
+}
+
+/* Card backgrounds */
+.mantine-Card-root {
+  background-color: var(--theme-surface) !important;
+  border-color: var(--theme-border) !important;
+}
+
+/* Button colors */
+.mantine-Button-root[data-variant="filled"] {
+  background-color: var(--theme-primary) !important;
+  color: var(--theme-text) !important;
+}
+
+.mantine-Button-root[data-variant="filled"]:hover {
+  background-color: var(--theme-primaryHover) !important;
+}
+
+.mantine-Button-root[data-variant="light"] {
+  background-color: var(--theme-primaryLight) !important;
+  color: var(--theme-primary) !important;
+}
+
+/* ActionIcon colors */
+.mantine-ActionIcon-root[data-variant="subtle"] {
+  color: var(--theme-textSecondary) !important;
+}
+
+.mantine-ActionIcon-root[data-variant="subtle"]:hover {
+  background-color: var(--theme-surfaceHover) !important;
+  color: var(--theme-text) !important;
+}
+
+/* Text colors */
+.mantine-Text-root {
+  color: var(--theme-text) !important;
+}
+
+.mantine-Text-root[data-c="dimmed"] {
+  color: var(--theme-textSecondary) !important;
+}
+
+/* Input backgrounds */
+.mantine-TextInput-input,
+.mantine-Select-input,
+.mantine-NumberInput-input {
+  background-color: var(--theme-surface) !important;
+  border-color: var(--theme-border) !important;
+  color: var(--theme-text) !important;
+}
+
+.mantine-TextInput-input:focus,
+.mantine-Select-input:focus,
+.mantine-NumberInput-input:focus {
+  border-color: var(--theme-primary) !important;
+}
+
+/* Modal backgrounds */
+.mantine-Modal-content {
+  background-color: var(--theme-surface) !important;
+}
+
+.mantine-Modal-header {
+  background-color: var(--theme-surface) !important;
+  border-bottom-color: var(--theme-border) !important;
+}
+
+/* Tabs */
+.mantine-Tabs-tab {
+  color: var(--theme-textSecondary) !important;
+}
+
+.mantine-Tabs-tab[data-active="true"] {
+  color: var(--theme-primary) !important;
+  border-bottom-color: var(--theme-primary) !important;
+}
+
+/* Badge colors */
+.mantine-Badge-root[data-variant="light"] {
+  background-color: var(--theme-primaryLight) !important;
+  color: var(--theme-primary) !important;
+}
+
+/* Alert backgrounds */
+.mantine-Alert-root {
+  background-color: var(--theme-surface) !important;
+  border-color: var(--theme-border) !important;
+}
+
+/* Theme transition */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Custom theme utility classes */
+.theme-primary { color: var(--theme-primary) !important; }
+.theme-primary-bg { background-color: var(--theme-primary) !important; }
+.theme-primary-border { border-color: var(--theme-primary) !important; }
+
+.theme-accent { color: var(--theme-accent) !important; }
+.theme-accent-bg { background-color: var(--theme-accent) !important; }
+.theme-accent-border { border-color: var(--theme-accent) !important; }
+
+.theme-success { color: var(--theme-success) !important; }
+.theme-success-bg { background-color: var(--theme-success) !important; }
+.theme-success-border { border-color: var(--theme-success) !important; }
+
+.theme-warning { color: var(--theme-warning) !important; }
+.theme-warning-bg { background-color: var(--theme-warning) !important; }
+.theme-warning-border { border-color: var(--theme-warning) !important; }
+
+.theme-error { color: var(--theme-error) !important; }
+.theme-error-bg { background-color: var(--theme-error) !important; }
+.theme-error-border { border-color: var(--theme-error) !important; }
+
+/* Task status theme classes */
+.theme-todo { color: var(--theme-todo) !important; }
+.theme-todo-bg { background-color: var(--theme-todo) !important; }
+.theme-todo-border { border-color: var(--theme-todo) !important; }
+
+.theme-inProgress { color: var(--theme-inProgress) !important; }
+.theme-inProgress-bg { background-color: var(--theme-inProgress) !important; }
+.theme-inProgress-border { border-color: var(--theme-inProgress) !important; }
+
+.theme-onHold { color: var(--theme-onHold) !important; }
+.theme-onHold-bg { background-color: var(--theme-onHold) !important; }
+.theme-onHold-border { border-color: var(--theme-onHold) !important; }
+
+.theme-done { color: var(--theme-done) !important; }
+.theme-done-bg { background-color: var(--theme-done) !important; }
+.theme-done-border { border-color: var(--theme-done) !important; }
+
+/* Priority theme classes */
+.theme-high { color: var(--theme-high) !important; }
+.theme-high-bg { background-color: var(--theme-high) !important; }
+.theme-high-border { border-color: var(--theme-high) !important; }
+
+.theme-medium { color: var(--theme-medium) !important; }
+.theme-medium-bg { background-color: var(--theme-medium) !important; }
+.theme-medium-border { border-color: var(--theme-medium) !important; }
+
+.theme-low { color: var(--theme-low) !important; }
+.theme-low-bg { background-color: var(--theme-low) !important; }
+.theme-low-border { border-color: var(--theme-low) !important; }
+
+/* Surface theme classes */
+.theme-surface { background-color: var(--theme-surface) !important; }
+.theme-surface-hover { background-color: var(--theme-surfaceHover) !important; }
+.theme-surface-active { background-color: var(--theme-surfaceActive) !important; }
+
+/* Text theme classes */
+.theme-text { color: var(--theme-text) !important; }
+.theme-text-secondary { color: var(--theme-textSecondary) !important; }
+.theme-text-muted { color: var(--theme-textMuted) !important; }
+
+/* Border theme classes */
+.theme-border { border-color: var(--theme-border) !important; }
+.theme-border-light { border-color: var(--theme-borderLight) !important; }
+
+/* Shadow theme class */
+.theme-shadow { box-shadow: 0 2px 8px var(--theme-shadow) !important; }
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  :root {
+    --theme-border: #000000;
+    --theme-text: #000000;
+    --theme-background: #ffffff;
+  }
+}
